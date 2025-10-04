@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --bg-color: #121212;
+      --card-color: #1e1e1e;
+      --text-color: #eaeaea;
+      --accent-color: #3498db;
+      --hover-color: #2980b9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .container {
+      background-color: var(--card-color);
+      padding: 2.5rem;
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 100%;
+      max-width: 420px;
+      animation: fadeIn 0.8s ease;
+    }
+
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent-color);
+      margin-bottom: 1.2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      color: #aaa;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: var(--text-color);
+      border: 1px solid #2c2c2c;
+      padding: 12px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      font-size: 1rem;
+      background-color: #181818;
+    }
+
+    .social-link i {
+      margin-right: 10px;
+      color: var(--accent-color);
+      font-size: 1.3rem;
+      transition: transform 0.3s ease;
+    }
+
+    .social-link:hover {
+      background-color: var(--hover-color);
+      color: white;
+    }
+
+    .social-link:hover i {
+      transform: scale(1.1);
+      color: white;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        padding: 2rem 1.5rem;
+      }
+      .profile-pic {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Replace the image below with your own photo -->
+    <img src="https://via.placeholder.com/150" alt="Your Profile" class="profile-pic" />
+
+    <!-- Optional: Add your name and title -->
+    <h1>John Doe</h1>
+    <p class="subtitle">Frontend Developer</p>
+
+    <div class="social-links">
+      <a href="https://github.com/yourusername" target="_blank" class="social-link">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-link">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://twitter.com/yourusername" target="_blank" class="social-link">
+        <i class="fab fa-twitter"></i> Twitter
+      </a>
+      <a href="mailto:youremail@example.com" class="social-link">
+        <i class="fas fa-envelope"></i> Email Me
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
